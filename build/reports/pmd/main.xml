@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pmd xmlns="http://pmd.sourceforge.net/report/2.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://pmd.sourceforge.net/report/2.0.0 https://pmd.github.io/schema/report_2_0_0.xsd" version="7.15.0" timestamp="2025-08-05T19:12:59.780">
+<file name="/Users/tylergordon/Downloads/Worksheet2_SAED-main/src/main/java/edu/curtin/cron/Job.java">
+<violation beginline="32" endline="32" begincolumn="28" endcolumn="34" rule="CloseResource" ruleset="Error Prone" package="edu.curtin.cron" class="Job" method="run" variable="reader" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.15.0/pmd_rules_java_errorprone.html#closeresource" priority="3">
+Ensure that resources like this BufferedReader object are closed after use
+</violation>
+</file>
+<file name="/Users/tylergordon/Downloads/Worksheet2_SAED-main/src/main/java/edu/curtin/cron/Logger.java">
+<violation beginline="29" endline="29" begincolumn="13" endcolumn="29" rule="UseNotifyAllInsteadOfNotify" ruleset="Multithreading" package="edu.curtin.cron" class="Logger" method="setMessage" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.15.0/pmd_rules_java_multithreading.html#usenotifyallinsteadofnotify" priority="3">
+Call Thread.notifyAll() rather than Thread.notify()
+</violation>
+<violation beginline="38" endline="38" begincolumn="34" endcolumn="38" rule="UnusedAssignment" ruleset="Best Practices" package="edu.curtin.cron" class="Logger" method="start" variable="msgToLog" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.15.0/pmd_rules_java_bestpractices.html#unusedassignment" priority="3">
+The initializer for variable 'msgToLog' is never used (overwritten on line 50)
+</violation>
+<violation beginline="52" endline="52" begincolumn="20" endcolumn="36" rule="UseNotifyAllInsteadOfNotify" ruleset="Multithreading" package="edu.curtin.cron" class="Logger" method="start" externalInfoUrl="https://docs.pmd-code.org/pmd-doc-7.15.0/pmd_rules_java_multithreading.html#usenotifyallinsteadofnotify" priority="3">
+Call Thread.notifyAll() rather than Thread.notify()
+</violation>
+</file>
+</pmd>
